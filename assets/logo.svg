@@ -1,10 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 34">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 176">
   <title>ALYVIRE</title>
-  <g fill="none" stroke="#80d6e5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M2 27 14.1 6l12.1 21M7.4 18.2c3.2 2.4 6.4 2.6 10.1.6 2.6-1.4 4.4-1.6 6.2-1.1"/>
-    <path d="M28.8 10v6m-3-3h6"/>
+  <g transform="translate(-290 -106) scale(.5)" fill="#80d6e5">
+    <path d="M580 524 733 241q5-12 16-12h38q9 0 15 11l69 128q-22 11-55 16l-48-89-117 229Z"/>
+    <path d="M842 448q31-8 56-27l58 103h-72Z"/>
+    <path fill="#a0e2ee" d="M580 524q38-69 87-96c82-43 164-12 246-76v42c-47 48-105 49-159 54-53 5-78 26-103 76Z"/>
   </g>
-  <g fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter">
-    <path d="M41 24 47 10l6 14m-9.7-5.1h7.4M61 10v14h10m6-14 6 7 6-7m-6 7v7m13-14 6 14 6-14m8 0v14m9 0V10h6.4a4 4 0 0 1 0 8H125m5 0 6 6m9 0V10h11m-11 7h9m-9 7h11"/>
+  <g transform="translate(-110 -546)" fill="#fff">
+    <path fill-rule="evenodd" d="m351 677 49-86h20l48 86h-21l-11-20h-53l-11 20Zm41-36h35l-17.5-32Z"/>
+    <path d="M513 591h19v69h55v17h-74Zm95 0h26l27 35 28-35h25l-43 51v35h-19v-35Zm137 0h22l32 65 32-65h22l-45 86h-18Zm152 0h19v86h-19Z"/>
+    <path fill-rule="evenodd" d="M969 591h51c23 0 35 10 35 28 0 15-7 23-23 27l25 31h-23l-23-31h-23v31h-19Zm19 16v23h31c11 0 17-4 17-11 0-8-5-12-17-12Z"/>
+    <path d="M1105 591h79v16h-60v18h53v16h-53v19h60v17h-79Z"/>
   </g>
 </svg>
