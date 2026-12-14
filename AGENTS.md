@@ -1,6 +1,6 @@
 # ALYVIRE
 
-ALYVIRE combines the Finnish words Äly (intelligence) and Vire (vitality, energy). Its taglines are “Intelligence in motion.” and “Nordic roots. Global intelligence.”
+ALYVIRE combines the Finnish words Äly (intelligence) and Vire (vitality, energy). Its tagline is “Intelligence in Motion.”
 
 - Keep the design Nordic, minimal, and generous with whitespace. The palette is midnight navy `#080F19`, Nordic ice `#80D6E5`, white `#FFFFFF`, and secondary text `#AEBED0`.
 - Keep the site in semantic HTML, CSS, and vanilla JavaScript, with no build step or runtime dependencies. Use relative paths for site assets so GitHub Pages can serve the site from a repository subpath.
