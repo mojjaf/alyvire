@@ -53,7 +53,7 @@ section[id] { scroll-margin-top: 30px; }
   border-bottom: 1px solid #b5d9e21e;
 }
 .brand, .site-footer img { display: block; flex: none; }
-.brand img { display: block; width: 158px; height: auto; }
+.brand img { display: block; width: 175px; height: auto; }
 .site-nav { display: flex; align-items: center; gap: clamp(25px, 3.3vw, 48px); }
 .site-nav a {
   display: inline-flex;
@@ -253,7 +253,7 @@ section[id] { scroll-margin-top: 30px; }
 }
 @media (max-width: 680px) {
   .header-inner { min-height: 73px; flex-wrap: wrap; column-gap: 14px; row-gap: 0; }
-  .brand img { width: 137px; }
+  .brand img { width: 148px; }
   .site-nav { width: 100%; justify-content: space-between; gap: 10px; padding: 0 0 12px; }
   .menu-toggle {
     display: inline-flex;
